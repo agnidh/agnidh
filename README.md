@@ -1,8 +1,11 @@
 # Hi, I'm Agnidh Ghosh
 
-I'm a problem solver. Right now I solve problems through visibility and tooling: I find where the business is losing time, leads or money, then build the dashboards and tools that let the people closest to the problem see it and act on it, every day.
+I'm a problem solver. Right now I solve problems through visibility and tooling: I find where the business is losing time, leads or money, then build what lets the people closest to the problem see it and act on it, every day. Doing that has made me an expert in two disciplines:
 
-I work in the founder's office at 30 Sundays, a couples-travel startup backed by Info Edge and Bessemer Venture Partners, where I own revenue analytics and program management end to end.
+- **Business intelligence.** I turn scattered data into one set of numbers a company trusts: one definition per metric, every figure reconciled deal by deal against the source finance uses, and delivered where decisions are made, in dashboards people open every working day and in an MCP server leaders query from their own Claude.
+- **Program management.** I take a problem from the person living with it to a product they use every day: discovery on the floor, scope and priorities, build, reconciliation, rollout and adoption, then running it month after month across more than a dozen live products. That includes company-wide moves to a cloud dialer, WhatsApp Business and an in-house sales CRM.
+
+I work in the founder's office at 30 Sundays, a couples-travel startup backed by Info Edge and Bessemer Venture Partners, where I own business intelligence, revenue analytics and program management end to end.
 
 The sales function, nearly 200 sellers with their team leads, managers and business heads, runs its working day on dashboards I designed, built and keep running. They came out of fieldwork, not a brief: I did the calling myself, shadowed team leads and business heads in every business unit, and ran time-and-motion studies on the sales floor before building anything. Around them sit leadership views, supply and customer-experience tools, WhatsApp automation and AI tooling.
 
