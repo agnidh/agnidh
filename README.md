@@ -1,6 +1,8 @@
 # Hi, I'm Agnidh Ghosh
 
-I work in the founder's office at 30 Sundays, a couples-travel startup backed by Info Edge and Bessemer Venture Partners. I own revenue analytics and program management end to end.
+I'm a problem solver. Right now I solve problems through visibility and tooling: I find where the business is losing time, leads or money, then build the dashboards and tools that let the people closest to the problem see it and act on it, every day.
+
+I work in the founder's office at 30 Sundays, a couples-travel startup backed by Info Edge and Bessemer Venture Partners, where I own revenue analytics and program management end to end.
 
 The sales function, nearly 200 sellers with their team leads, managers and business heads, runs its working day on dashboards I designed, built and keep running. They came out of fieldwork, not a brief: I did the calling myself, shadowed team leads and business heads in every business unit, and ran time-and-motion studies on the sales floor before building anything. Around them sit leadership views, supply and customer-experience tools, WhatsApp automation and AI tooling.
 
